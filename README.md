@@ -1,5 +1,8 @@
 # Property Intelligence Engine
 
+[![CI](https://github.com/Miguesh/Property-Intelligence-Engine/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Miguesh/Property-Intelligence-Engine/actions/workflows/ci.yml)
+[![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Property Intelligence Engine is a reusable FastAPI service that analyzes short-term-rental
 listing content and returns explainable quality, SEO, and readability scores alongside
 prioritized recommendations and improved copy.
@@ -111,3 +114,8 @@ external-provider validation checklist.
 - [Testing and evaluation](docs/testing-and-evaluation.md)
 - [Architecture decision records](docs/adr/README.md)
 - [Contributing](CONTRIBUTING.md)
+
+## License and example content
+
+The original code, documentation, examples, and bundled editorial guidance are available under
+the [MIT License](LICENSE). Dependencies and provider services retain their own terms.
